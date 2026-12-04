@@ -5,13 +5,15 @@
       "title": "نموذج 1",
       "description": "غلاف تقرير",
       "uploadedAt": "2026-12-04T14:54:40.675Z",
-      "size": 130404
+      "size": 130404,
+      "preview": "previews/cover-1.jpg"
     },
     "نموذج 2.docx": {
       "title": "نموذج 2",
       "description": "غلاف تقرير",
       "uploadedAt": "2026-12-04T14:54:42.146Z",
-      "size": 140368
+      "size": 140368,
+      "preview": "previews/cover-2.jpg"
     }
   }
 }
